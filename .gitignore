@@ -1,0 +1,27 @@
+# Môi trường ảo (Virtual Environments)
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Biến môi trường và bảo mật (IMPORTANT)
+.env
+*.pem
+secrets.json
+
+# Cơ sở dữ liệu và dữ liệu vector (ChromaDB)
+chroma_db/
+*.sqlite3
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Cấu hình IDE
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langgraph
+langchain-google-genai
+langsmith
+chromadb
+pydantic
+python-dotenv
+requests
+langchain-community

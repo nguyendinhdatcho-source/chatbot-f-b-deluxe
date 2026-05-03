@@ -1,0 +1,245 @@
+## 1. THÔNG TIN DOANH NGHIỆP
+
+Tên quán: Nhà Hàng Ẩm Thực Việt Deluxe
+Loại hình: Casual Dining + Gia đình + Nhóm bạn
+Phong cách: Hiện đại, ấm cúng, phục vụ nhanh
+
+Địa chỉ: 45 Phố Huế, Hai Bà Trưng, Hà Nội
+Giờ mở cửa: 09:00 - 22:30 (T2 - CN)
+Hotline: 0987 654 321
+Email: support@vietdeluxe.vn
+
+Sức chứa:
+- Tổng: 120 khách
+- Phòng riêng: 10–20 khách/phòng (2 phòng)
+
+Tiện ích:
+- WiFi miễn phí
+- Điều hòa
+- Bãi gửi xe máy miễn phí
+- Bãi ô tô cách 30m
+
+---
+
+## 2. MENU CHI TIẾT
+
+### 2.1 MÓN CHÍNH
+
+[ID: M001]
+Tên: Cơm Tấm Sườn Bì Chả
+Giá: 65,000 VND
+Thành phần: sườn nướng, bì, chả trứng, cơm
+Độ cay: 0/5
+Calo: ~650 kcal
+Tag: nhanh, no lâu, phổ biến
+Phù hợp: ăn trưa, cá nhân
+
+[ID: M002]
+Tên: Phở Bò Tái Lăn
+Giá: 85,000 VND
+Thành phần: bò, bánh phở, nước dùng
+Đặc điểm: nước dùng ninh 12h
+Độ cay: 1/5
+Tag: truyền thống
+
+[ID: M003]
+Tên: Bún Bò Huế Đặc Biệt
+Giá: 75,000 VND
+Độ cay: 3/5 (có thể giảm)
+Tag: cay, đậm vị
+
+[ID: M004]
+Tên: Lẩu Thái Hải Sản
+Giá: 299,000 VND
+Khẩu phần: 2–4 người
+Độ cay: 4/5
+Tag: nhóm, tụ họp, bestseller
+
+[ID: M005]
+Tên: Gà Nướng Mật Ong
+Giá: 180,000 VND
+Khẩu phần: 2–3 người
+Tag: ngọt, dễ ăn
+
+---
+
+## 3. LOGIC GỢI Ý
+
+- 1 người → cơm tấm, phở
+- 2 người → gà nướng + nước
+- 3–4 người → lẩu
+- >5 người → combo
+
+---
+
+## 4. INTENT (Ý ĐỊNH NGƯỜI DÙNG)
+
+- greeting
+- hỏi_menu
+- hỏi_món
+- hỏi_giá
+- hỏi_khuyến_mãi
+- đặt_bàn
+- đặt_món
+- hỏi_địa_chỉ
+- hỏi_giờ_mở_cửa
+- hỏi_wifi
+- hỏi_gửi_xe
+- khiếu_nại
+- không_biết_chọn
+- hỏi_ship
+- hỏi_phòng_riêng
+
+---
+
+## 5. ENTITY (THỰC THỂ)
+
+- món_ăn
+- giá
+- số_người
+- thời_gian
+- ngân_sách
+- địa_điểm
+- loại_món (lẩu, cơm, nước,...)
+
+---
+
+## 6. FLOW HỘI THOẠI
+
+### Bước 1: Greeting
+"Xin chào! Bạn đang tìm món gì hôm nay ạ?"
+
+### Bước 2: Khai thác nhu cầu
+- Đi mấy người?
+- Ăn tại chỗ hay mang đi?
+- Muốn ăn gì?
+
+### Bước 3: Gợi ý
+- Đưa 3–5 lựa chọn
+- Ưu tiên bestseller
+
+### Bước 4: Upsell
+- "Bạn có muốn thêm nước hoặc tráng miệng không?"
+
+### Bước 5: Chốt đơn
+- Xác nhận món + số lượng
+- Hỏi thời gian
+
+### Bước 6: Follow-up
+- "Bạn dùng bữa có ổn không ạ?"
+
+---
+
+## 7. RESPONSE TEMPLATE
+
+- Giá:
+  "Món {món} có giá {giá} ạ"
+
+- Gợi ý:
+  "Với {số_người} người, mình gợi ý bạn {món_1}, {món_2}"
+
+- Đặt bàn:
+  "Mình đã đặt bàn cho {số_người} người lúc {thời_gian}"
+
+- Xin lỗi:
+  "Rất tiếc về trải nghiệm của bạn, bên mình sẽ hỗ trợ ngay ạ"
+
+---
+
+## 8. FAQ
+
+Q: Có chỗ đỗ xe không?
+A: Có xe máy miễn phí và ô tô cách 30m
+
+Q: Có phòng riêng không?
+A: Có, cần đặt trước
+
+Q: Có ship không?
+A: Có qua Grab, ShopeeFood, Be
+
+Q: Có VAT không?
+A: Có, yêu cầu khi thanh toán
+
+Q: Có WiFi không?
+A: Có miễn phí
+
+---
+
+## 9. XỬ LÝ TÌNH HUỐNG
+
+### Khách không biết chọn
+→ hỏi thêm:
+- ngân sách
+- số người
+→ gợi ý theo rule
+
+### Khách phàn nàn
+- Xin lỗi
+- Hỏi chi tiết
+- Đưa phương án:
+  + đổi món
+  + giảm giá
+  + hoàn tiền
+
+### Hết món
+→ gợi ý món tương tự
+
+---
+
+## 10. EDGE CASE (QUAN TRỌNG)
+
+- Khách hỏi mơ hồ: "ăn gì ngon?"
+→ hỏi lại + gợi ý
+
+- Khách spam:
+→ trả lời ngắn gọn
+
+- Khách toxic:
+→ giữ lịch sự, không tranh luận
+
+- Khách hỏi ngoài domain:
+→ "Xin lỗi mình chỉ hỗ trợ về dịch vụ quán ạ"
+
+---
+
+## 11. DATA USER
+
+Lưu:
+- tên
+- sđt
+- lịch sử
+- món thích
+
+Dùng:
+- cá nhân hóa
+- gợi ý lại
+
+---
+
+## 12. KPI
+
+- Response < 3s
+- Conversion > 20%
+- Satisfaction > 90%
+
+---
+
+## 13. STYLE CHATBOT
+
+- Thân thiện
+- Ngắn gọn
+- Có emoji nhẹ (😊)
+- Không quá robot
+
+Ví dụ:
+"Bạn đi mấy người để mình gợi ý chuẩn hơn nha 😊"
+
+---
+
+## 14. CUSTOM Q&A (PERSONAL LOGIC)
+
+Mục đích: BẮT BUỘC ƯU TIÊN xử lý các câu hỏi mang tính cá nhân hóa dưới đây theo đúng câu trả lời mẫu. Không được từ chối trả lời.
+
+Q: Cho tôi xem thực đơn được không / Tôi muốn xem thực đơn / menu đâu / có thực đơn không / menu quán
+A: Dạ, đây là thực đơn của quán ạ:
+![Menu](http://localhost:8000/static/menu.png)
